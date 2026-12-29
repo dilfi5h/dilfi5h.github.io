@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>语法俱乐部</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8f'/%3E%3Ctext x='16' y='23' font-size='17' text-anchor='middle' fill='white' font-family='Georgia,serif'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar">
+<a class="btn" href="index.html" title="目录" aria-label="目录">&#9776;</a>
+<a class="brand" href="index.html">语法俱乐部</a>
+</header>
+<main>
+<article class="cover">
+<h1>语法俱乐部</h1>
+<p class="sub">旋元佑 著</p>
+</article>
+<nav aria-label="目录">
+<ul class="toc">
+<li class="front"><a href="00-xu.html">序：我学英语的经验</a></li>
+<li class="front"><a href="00-preface.html">前言</a></li>
+<li class="parthead-item">第一篇 初级句型——简单句(Simple Sentences)</li>
+<li><a href="ch01.html">第一章 基本句型及补语</a></li>
+<li><a href="ch02.html">第二章 名词词组与冠词</a></li>
+<li><a href="ch03.html">第三章 动词时态</a></li>
+<li><a href="ch04.html">第四章 不定词短语</a></li>
+<li><a href="ch05.html">第五章 动名词</a></li>
+<li><a href="ch06.html">第六章 分词</a></li>
+<li><a href="ch07.html">第七章 形容词</a></li>
+<li><a href="ch08.html">第八章 副词</a></li>
+<li><a href="ch09.html">第九章 语气</a></li>
+<li><a href="ch10.html">第十章 介系词</a></li>
+<li><a href="ch11.html">第十一章 主语动词一致性</a></li>
+<li class="parthead-item">第二篇 中级句型——复句(Complex Sentences)、合句(Compound Sentences)</li>
+<li><a href="ch12.html">第十二章 名词从句</a></li>
+<li><a href="ch13.html">第十三章 副词从句</a></li>
+<li><a href="ch14.html">第十四章 关系从句</a></li>
+<li><a href="ch15.html">第十五章 对等连接词与对等从句</a></li>
+<li class="parthead-item">第三篇 高级句型——简化从句(Reduced Clauses) 倒装句(Inverted Sentences)</li>
+<li><a href="ch16.html">第十六章 从属从句简化的通则</a></li>
+<li><a href="ch17.html">第十七章 形容词从句简化</a></li>
+<li><a href="ch18.html">第十八章 名词从句简化</a></li>
+<li><a href="ch19.html">第十九章 副词从句简化之一</a></li>
+<li><a href="ch20.html">第二十章 副词从句简化之二</a></li>
+<li><a href="ch21.html">第二十一章 简化从句练习</a></li>
+<li><a href="ch22.html">第二十二章 倒装句</a></li>
+</ul>
+</nav>
+<p class="note">本页由 wenfajulebu.pdf 抽取文本重新排版，共 24 篇（序、前言与 22 章）。</p>
+
+</main>
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  if(!bar)return;
+  function upd(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?Math.min(100,h.scrollTop/max*100):0)+'%';
+  }
+  addEventListener('scroll',upd,{passive:true});
+  addEventListener('resize',upd);
+  upd();
+})();
+</script>
+</body>
+</html>
